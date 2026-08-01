@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend's Day ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Floating Hearts Background Container -->
+    <div id="hearts-container"></div>
+
+    <main class="main-container">
+
+        <!-- 1. LOADING SCREEN -->
+        <section id="screen-loading" class="screen active">
+            <div class="glass-card loading-card">
+                <div class="heart-pulse-wrapper">
+                    <div class="glowing-heart">❤️</div>
+                </div>
+                <p id="loading-text" class="loading-text">Looking for every reason I love you...</p>
+                <div class="progress-bar-container">
+                    <div id="loading-bar" class="progress-bar-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. WELCOME LETTER -->
+        <section id="screen-welcome" class="screen">
+            <div class="glass-card">
+                <h1 class="heading-playfair">To My Favorite Notification ❤️</h1>
+                <div class="letter-body">
+                    <p>Hi Babbyyyyyyy ❤️</p>
+                    <p>Happy Girlfriend's Day.</p>
+                    <p>I wanted to make something with my own hands.</p>
+                    <p>Every animation... Every question... Every little detail... was made while thinking about you.</p>
+                    <p>Stay until the end.</p>
+                    <p>I saved the best part for last.</p>
+                </div>
+                <button id="btn-welcome-next" class="btn-glow">Continue 🌸</button>
+            </div>
+        </section>
+
+        <!-- 3. SMALL REQUEST SCREEN -->
+        <section id="screen-request" class="screen">
+            <div class="glass-card">
+                <h2 class="heading-playfair">One Small Request...</h2>
+                <p class="card-text">Please stay until the end. I promise it'll be worth it.</p>
+                <button id="btn-request-next" class="btn-glow">Let's Go ❤️</button>
+            </div>
+        </section>
+
+        <!-- 4. QUIZ SCREEN -->
+        <section id="screen-quiz" class="screen">
+            <div class="glass-card quiz-card">
+                <div class="quiz-header">
+                    <span id="quiz-progress-text" class="quiz-progress">Question 1 of 10</span>
+                </div>
+                <h2 id="quiz-question" class="heading-playfair quiz-question-text"></h2>
+                <div id="quiz-options" class="quiz-options-grid"></div>
+            </div>
+        </section>
+
+        <!-- 5. MEMORY SCREEN (Post Q6) -->
+        <section id="screen-memory-gc" class="screen">
+            <div class="glass-card">
+                <h2 class="heading-playfair">One Random Group Chat...</h2>
+                <p class="card-text">We met in a random GC called Yappers. Then we started playing BGMI. Then Instagram. Then talking every day. Now... You're my favorite person.</p>
+                <button id="btn-gc-continue" class="btn-glow">Continue ❤️</button>
+            </div>
+        </section>
+
+        <!-- 6. 27 JUNE MEMORY SCREEN (Post Q7 Part 1) -->
+        <section id="screen-memory-date" class="screen">
+            <div class="glass-card">
+                <h2 class="heading-playfair">27 June ❤️</h2>
+                <p class="card-text">The day everything changed. Thank you for choosing me.</p>
+                <button id="btn-date-continue" class="btn-glow">Continue ❤️</button>
+            </div>
+        </section>
+
+        <!-- 7. DRUNK CONFESSION SCREEN (Post Q7 Part 2) -->
+        <section id="screen-drunk-confession" class="screen">
+            <div class="glass-card">
+                <h2 class="heading-playfair">One Of My Favorite Memories ❤️</h2>
+                <p class="card-text">Thank God you were drunk that day. I'm really glad I had the courage to tell you that I like you. Best decision I ever made.</p>
+                <button id="btn-drunk-continue" class="btn-glow">Continue ❤️</button>
+            </div>
+        </section>
+
+        <!-- 8. "LIKE..." MEMORY SCREEN (Post Q9) -->
+        <section id="screen-memory-like" class="screen">
+            <div class="glass-card">
+                <h2 class="heading-playfair">LIKE... LIKE... LIKE... LIKE...</h2>
+                <p class="card-text">You literally say "Like" every 10 seconds 😂❤️</p>
+                <button id="btn-like-continue" class="btn-glow">Continue ❤️</button>
+            </div>
+        </section>
+
+        <!-- 9. VOICE MESSAGE SCREEN -->
+        <section id="screen-voice" class="screen">
+            <div class="glass-card">
+                <h2 class="heading-playfair">One Last Thing...</h2>
+                <p class="card-text">Instead of reading... I'd rather let you hear me.</p>
+                <div class="audio-player-wrapper">
+                    <audio id="audio-player" controls preload="auto">
+                        <source src="audio/surprise.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+                <button id="btn-voice-continue" class="btn-glow">Continue ❤️</button>
+            </div>
+        </section>
+
+        <!-- 10. ENDING LETTER SCREEN -->
+        <section id="screen-ending-letter" class="screen">
+            <div class="glass-card">
+                <div id="typewriter-container" class="typewriter-text"></div>
+            </div>
+        </section>
+
+        <!-- 11. COUNTDOWN SCREEN -->
+        <section id="screen-countdown" class="screen">
+            <div class="countdown-wrapper">
+                <span id="countdown-number" class="countdown-display">3</span>
+            </div>
+        </section>
+
+        <!-- 12. FINAL MESSAGE SCREEN -->
+        <section id="screen-final" class="screen">
+            <div class="glass-card final-card">
+                <h1 class="heading-playfair">I'd still choose you in every lifetime.</h1>
+                <p class="final-subtext">I love you Babbyyyyyyy ❤️</p>
+                <p class="final-subtext highlight">Happy Girlfriend's Day ❤️</p>
+                <p class="signature">--- Your Jaanu</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
